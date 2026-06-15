@@ -1,0 +1,5 @@
+<?php
+if ( ! defined( 'WPINC' ) ) {
+	exit;
+}
+return json_decode( '{"lastScanTimestamp": 1781424928, "nextScanTimestamp": 1781496000.0, "username": "moda1", "malware": [], "config": {"MALWARE_SCANNING": {"enable_scan_cpanel": true, "default_action": "cleanup"}, "PROACTIVE_DEFENCE": {"blamer": true}}, "license": {"status": true, "expiration": null, "user_limit": 2147483647, "id": "SSEJR5LixEJRdH5S", "user_count": 441, "message": "", "license_type": "imunify360", "upgrade_url": null, "upgrade_url_360": null, "redirect_url": "https://cln.cloudlinux.com/console/imunify360/servers/SSEJR5LixEJRdH5S/products/IM_UN/convert", "eligible_for_imunify_patch": false}, "versions": {"imunify-ui": "8.11.3-1.noarch", "imunify-antivirus": "8.8.3-6.x86_64", "imunify360-firewall": "8.13.5-4.x86_64", "imunify-core": "8.9.5-3.x86_64"}}', true );
